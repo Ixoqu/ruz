@@ -13,7 +13,7 @@ void main() {
 class MyApp extends StatelessWidget {
   final ScheduleService scheduleService;
 
-  const MyApp({Key? key, required this.scheduleService}) : super(key: key);
+  const MyApp({super.key, required this.scheduleService});
 
   @override
   Widget build(BuildContext context) {

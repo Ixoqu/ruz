@@ -7,11 +7,11 @@ class CustomSearchBar extends StatefulWidget {
   final bool isLoading;
 
   const CustomSearchBar({
-    Key? key,
+    super.key,
     required this.hintText,
     required this.onSearch,
     this.isLoading = false,
-  }) : super(key: key);
+  });
 
   @override
   State<CustomSearchBar> createState() => _CustomSearchBarState();

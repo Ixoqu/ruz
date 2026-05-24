@@ -6,11 +6,11 @@ class WeekCalendar extends StatelessWidget {
   final VoidCallback onNextWeek;
 
   const WeekCalendar({
-    Key? key,
+    super.key,
     required this.currentStart,
     required this.onPrevWeek,
     required this.onNextWeek,
-  }) : super(key: key);
+  });
 
   String _formatDateFull(DateTime date) {
     const months = [
@@ -75,7 +75,7 @@ class WeekCalendar extends StatelessWidget {
                   child: Container(
                     padding: const EdgeInsets.all(10),
                     decoration: BoxDecoration(
-                      color: isDark ? Colors.grey.withOpacity(0.2) : Colors.grey.shade100,
+                      color: isDark ? Colors.grey.withValues(alpha: 0.2) : Colors.grey.shade100,
                       shape: BoxShape.circle,
                     ),
                     child: Icon(
@@ -112,7 +112,7 @@ class WeekCalendar extends StatelessWidget {
                   child: Container(
                     padding: const EdgeInsets.all(10),
                     decoration: BoxDecoration(
-                      color: isDark ? Colors.grey.withOpacity(0.2) : Colors.grey.shade100,
+                      color: isDark ? Colors.grey.withValues(alpha: 0.2) : Colors.grey.shade100,
                       shape: BoxShape.circle,
                     ),
                     child: Icon(

@@ -5,14 +5,14 @@ class LessonCard extends StatelessWidget {
   final Lesson lesson;
   final bool showGroup;
 
-  const LessonCard({Key? key, required this.lesson, this.showGroup = false}) : super(key: key);
+  const LessonCard({super.key, required this.lesson, this.showGroup = false});
 
   (Color bgColor, Color textColor, IconData icon) _getTypeStyle() {
     final type = lesson.lessonType.toLowerCase();
 
     if (type.contains('лекц')) {
       return (Colors.blue.shade50, Colors.blue.shade700, Icons.menu_book);
-    } else if (type.contains('практик') || type.contains('семинар')) {
+    } else if (type.contains('практик')) {
       return (Colors.green.shade50, Colors.green.shade700, Icons.people);
     } else if (type.contains('лабор')) {
       return (Colors.orange.shade50, Colors.orange.shade700, Icons.science);
@@ -32,7 +32,7 @@ class LessonCard extends StatelessWidget {
         color: isDark ? const Color(0xFF1E293B) : Colors.white,
         borderRadius: BorderRadius.circular(14),
         border: Border.all(
-          color: isDark ? Colors.grey.withOpacity(0.1) : Colors.grey.shade100,
+          color: isDark ? Colors.grey.withValues(alpha: 0.1) : Colors.grey.shade100,
         ),
       ),
       child: Padding(
@@ -87,7 +87,7 @@ class LessonCard extends StatelessWidget {
               decoration: BoxDecoration(
                 color: typeStyle.$1,
                 borderRadius: BorderRadius.circular(20),
-                border: Border.all(color: typeStyle.$2.withOpacity(0.3)),
+                border: Border.all(color: typeStyle.$2.withValues(alpha: 0.3)),
               ),
               child: Row(
                 mainAxisSize: MainAxisSize.min,

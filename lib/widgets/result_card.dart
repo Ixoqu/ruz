@@ -5,12 +5,7 @@ class ResultCard extends StatelessWidget {
   final String? subtitle;
   final VoidCallback onTap;
 
-  const ResultCard({
-    Key? key,
-    required this.title,
-    this.subtitle,
-    required this.onTap,
-  }) : super(key: key);
+  const ResultCard({super.key, required this.title, this.subtitle, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -29,7 +24,7 @@ class ResultCard extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.all(8),
                 decoration: BoxDecoration(
-                  color: isDark ? Colors.blue.withOpacity(0.2) : Colors.blue.shade50,
+                  color: isDark ? Colors.blue.withValues(alpha: 0.2) : Colors.blue.shade50,
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Icon(

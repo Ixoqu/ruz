@@ -10,7 +10,7 @@ import 'schedule_screen.dart';
 class SearchScreen extends StatefulWidget {
   final ScheduleService scheduleService;
 
-  const SearchScreen({Key? key, required this.scheduleService}) : super(key: key);
+  const SearchScreen({super.key, required this.scheduleService});
 
   @override
   State<SearchScreen> createState() => _SearchScreenState();
